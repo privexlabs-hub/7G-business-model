@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SectionTitle, Button, FeatureGrid } from "@/components/ui";
+import { SectionTitle, Button, FeatureGrid } from "../components/ui";
 
 export default function AboutPage() {
   return (

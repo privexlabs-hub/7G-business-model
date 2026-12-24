@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { SectionTitle, Button } from "@/components/ui";
-import { CATEGORIES, getServicesByCategory } from "@/lib/services";
+import { SectionTitle, Button } from "../components/ui";
+import { CATEGORIES, getServicesByCategory } from "../lib/services";
 
 export default function ServicesPage() {
   return (

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SectionTitle, FeatureGrid, Button } from "@/components/ui";
+import { SectionTitle, FeatureGrid, Button } from "./components/ui";
 
 export default function Home() {
   return (

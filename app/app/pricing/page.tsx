@@ -6,14 +6,14 @@ import {
   SectionTitle,
   Button,
   FeatureGrid,
-} from "@/components/ui";
+} from "../components/ui";
 import {
   SERVICES,
   CATEGORIES,
   getService,
   getServicesByCategory,
   NGN_PER_USD,
-} from "@/lib/services";
+} from "../lib/services";
 import {
   calculatePrice,
   tco,
@@ -22,7 +22,7 @@ import {
   CURRENCIES,
   type PricingConfig,
   type CostBreakdown,
-} from "@/lib/pricing";
+} from "../lib/pricing";
 
 const SUPPORT_PLANS = [
   { id: "basic", name: "Basic", fee: 75000, desc: "Business-hours support, weekly monitoring" },

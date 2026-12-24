@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { SectionTitle, Button } from "@/components/ui";
+import { SectionTitle, Button } from "../components/ui";
 
 export default function ContactPage() {
   const [submitting, setSubmitting] = useState(false);

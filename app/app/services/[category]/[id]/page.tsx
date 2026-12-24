@@ -1,7 +1,29 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { SectionTitle, Button } from "@/components/ui";
-import { getService, CATEGORIES, ngnToUsd } from "@/lib/services";
+import { SectionTitle, Button } from "../../../components/ui";
+import { getService, CATEGORIES, ngnToUsd } from "../../../lib/services";
+
+export async function generateStaticParams() {
+  const services = [
+    ...getService("svc-web-004") ? [{ category: "website", id: "svc-web-004" }] : [],
+    ...getService("svc-web-005") ? [{ category: "website", id: "svc-web-005" }] : [],
+    ...getService("svc-web-016") ? [{ category: "website", id: "svc-web-016" }] : [],
+    ...getService("svc-sft-001") ? [{ category: "software", id: "svc-sft-001" }] : [],
+    ...getService("svc-sft-003") ? [{ category: "software", id: "svc-sft-003" }] : [],
+    ...getService("svc-ai-001") ? [{ category: "ai", id: "svc-ai-001" }] : [],
+    ...getService("svc-ai-003") ? [{ category: "ai", id: "svc-ai-003" }] : [],
+    ...getService("svc-atm-001") ? [{ category: "automation", id: "svc-atm-001" }] : [],
+    ...getService("svc-inf-007") ? [{ category: "infrastructure", id: "svc-inf-007" }] : [],
+    ...getService("svc-edu-002") ? [{ category: "education", id: "svc-edu-002" }] : [],
+    ...getService("svc-edu-003") ? [{ category: "education", id: "svc-edu-003" }] : [],
+    ...getService("svc-edu-004") ? [{ category: "education", id: "svc-edu-004" }] : [],
+    ...getService("svc-edu-007") ? [{ category: "community", id: "svc-edu-007" }] : [],
+    ...getService("svc-edu-008") ? [{ category: "community", id: "svc-edu-008" }] : [],
+    ...getService("svc-aud-001") ? [{ category: "audit", id: "svc-aud-001" }] : [],
+    ...getService("svc-aud-002") ? [{ category: "audit", id: "svc-aud-002" }] : [],
+  ];
+  return services;
+}
 
 export default async function ServicePage({
   params,

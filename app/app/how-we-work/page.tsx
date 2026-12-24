@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SectionTitle, Button } from "@/components/ui";
+import { SectionTitle, Button } from "../components/ui";
 
 const STEPS = [
   { n: "1", title: "Enquiry", d: "Submit your project configuration via the pricing engine." },

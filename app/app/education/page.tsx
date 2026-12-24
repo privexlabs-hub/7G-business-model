@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SectionTitle, Button } from "@/components/ui";
+import { SectionTitle, Button } from "../components/ui";
 
 export default function EducationPage() {
   return (
