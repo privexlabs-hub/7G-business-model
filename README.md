@@ -19,7 +19,8 @@
 | `docs/operations/` | Project delivery SOP, maintenance SOP, incident response, backup & recovery, security management, client handover, change management |
 | `docs/legal/` | Ownership & licensing, data protection, service agreement, SLA requirements |
 | `docs/technical/` | Architecture, database schema, API documentation, deployment guide, security architecture, disaster recovery |
-| `docs/product/` | PRD, user journeys, acceptance criteria, release roadmap |
+|| `docs/product/` | PRD, user journeys, acceptance criteria, release roadmap ||
+|| `docs/ownership/` | Digital asset ownership, client onboarding, infrastructure access, trust & recovery, audit framework, provider management, asset pricing ||
 
 ---
 
